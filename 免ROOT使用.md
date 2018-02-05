@@ -3,3 +3,7 @@
 * ADB工具（下方提供）
 * 一些代码（下方提供）
 * 系统版本不小于Android5.0的设备（自备）
+## 资料下载
+* ADB工具（[Linux](https://app.playhi.cf/freezeyou/attachment/adb)或[Windows](https://app.playhi.cf/freezeyou/attachment/adb.exe)）
+* 代码（Linux或Windows）
+## 操作方法
