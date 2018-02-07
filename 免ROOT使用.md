@@ -11,5 +11,7 @@
 * **完整**解压缩先前下载的压缩包（.zip格式）
 * Linux用户执行解压后的 `apply.sh` ,Windows用户执行解压后的 `apply.cmd`
 * 如果`正在尝试启用免ROOT模式......`下方的提示包含 `Success:`，应该就成功了，如果出现`java.lang.IllegalStateException:`那么请检查您系统设置中`账户`中的账户是否**全部**删除了（需要全部删除，免ROOT启用后，可以再手动加回去）
+## 操作截图
+![截图](https://app.playhi.cf/freezeyou/pictures/20180207104242.png)!
 ## 需要帮助
 * 如有疑问，可以 [加入QQ群](https://shang.qq.com/wpa/qunwpa?idkey=1b94199f20fa607ca03d33a8b53f37203fbf721e84900a7e20d89ba5a6fd3da5) 或 前往`酷安FreezeYou!评论区` 或 至[论坛](https://forum.playhi.cf/forum.php?mod=forumdisplay&fid=58) 提问。
