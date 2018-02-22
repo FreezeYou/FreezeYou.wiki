@@ -9,7 +9,7 @@
 * 找到设备系统设置中的 `开发者选项` （没有的可以试试多点几下 `关于手机`，或搜索 `"您的设备型号"+开发者选项`）
 * 开启  `开发者选项` 中的 `Android 调试` 并将设备与具备ADB工具的计算机连接
 * **完整**解压缩先前下载的压缩包（.zip格式）
-* Linux用户执行解压后的 `apply.sh` ,Windows用户执行解压后的 `apply.cmd`
+* Linux用户执行解压后的 `apply.sh` ,Windows用户执行解压后的 `apply.cmd` 或 `apply` 
 * 如果`正在尝试启用免ROOT模式......`下方的提示包含 `Success:`，应该就成功了，如果出现`java.lang.IllegalStateException:`那么请检查您系统设置中`账户`中的账户是否**全部**删除了（需要全部删除，免ROOT启用后，可以再手动加回去）（实在删不掉的账户，可以试试先备份相关的应用数据以后卸载相关应用，成功后再恢复备份）
 ## 操作截图
 ![截图](https://app.playhi.cf/freezeyou/pictures/20180207104242.png)
