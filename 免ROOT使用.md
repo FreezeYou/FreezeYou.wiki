@@ -1,4 +1,5 @@
 # 免ROOT使用
+###### _[AutumnBox](https://atmb.top/) 现已支持便捷启用 FreezeYou! 免ROOT模式。_
 ## 所需材料
 * ADB工具（下方提供）
 * 一些代码（下方提供）
