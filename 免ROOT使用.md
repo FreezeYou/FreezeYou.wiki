@@ -1,5 +1,3 @@
-# 免ROOT使用
-###### _[AutumnBox](https://atmb.top/) 现已支持便捷启用 FreezeYou! 免ROOT模式。_
 ## 所需材料
 * ADB工具（下方提供）
 * 一些代码（下方提供）
@@ -16,6 +14,7 @@
 ## 操作截图
 ![截图](https://app.playhi.cf/freezeyou/pictures/20180207104242.png)
 ## 更多资料
+* [AutumnBox](https://atmb.top/) 现已支持便捷启用 FreezeYou! 免ROOT模式。
 * 核心代码：`adb shell dpm set-device-owner cf.playhi.freezeyou/.DeviceAdminReceiver`
 ## 需要帮助
 * 如有疑问，可以 [加入QQ群](https://shang.qq.com/wpa/qunwpa?idkey=1b94199f20fa607ca03d33a8b53f37203fbf721e84900a7e20d89ba5a6fd3da5) 或 前往`酷安FreezeYou!评论区` 或 至[论坛](https://forum.playhi.cf/forum.php?mod=forumdisplay&fid=58) 提问。
