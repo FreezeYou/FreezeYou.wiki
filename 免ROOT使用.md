@@ -3,7 +3,7 @@
 * 一些代码（下方提供）
 * 系统版本不小于Android5.0的设备（自备）
 ## 资料下载
-* [ADB工具与代码包（.zip格式）](https://app.playhi.cf/freezeyou/attachment/urt.zip)**[下载](https://app.playhi.cf/freezeyou/attachment/urt.zip)**
+* [ADB工具与代码包（.zip格式）：](https://app.playhi.cf/freezeyou/attachment/urt.zip) **[下载地址1(源站)](https://app.playhi.cf/freezeyou/attachment/urt.zip)** | **[下载地址2(百度网盘)](https://pan.baidu.com/s/1ieZXPGzket6XynBCztsiYw)** 
 ## 操作方法
 * 找到设备系统设置中的 `开发者选项` （没有的可以试试多点几下 `关于手机`，或搜索 `"您的设备型号"+开发者选项`）
 * 开启  `开发者选项` 中的 `Android 调试` 并将设备与具备ADB工具的计算机连接
