@@ -1,7 +1,7 @@
 ## 所需材料
 * ADB工具（下方提供）
 * 一些代码（下方提供）
-* 系统版本不小于Android5.0的设备（自备）
+* 系统版本不小于Android5.0且已安装FreezeYou的设备（自备）
 ## 资料下载
 * [ADB工具与代码包（.zip格式）：](https://app.playhi.cf/freezeyou/attachment/urt.zip) **[下载地址1(源站)](https://app.playhi.cf/freezeyou/attachment/urt.zip)** | **[下载地址2(百度网盘)](https://pan.baidu.com/s/1ieZXPGzket6XynBCztsiYw)** 
 ## 操作方法
