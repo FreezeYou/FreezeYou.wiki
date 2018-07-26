@@ -1,5 +1,5 @@
 ###### 注：免ROOT目前已知在部分特定系统环境下难以成功启用，如 个别搭载YunOS系统的设备、部分搭载Funtouch OS系统的设备。
-## 发生什么啦？🌞
+## 发生什么啦？
 ### adb server version doesn't match this client（常见于Windows用户）
 * 把解压后得到的adb文件，删去占用空间较大的那个（约2544KB），再试试？
 ### java.lang.IllegalStateException:（“正在尝试启用免ROOT模式……”）
@@ -7,4 +7,4 @@
 
 
 ## 需要帮助
-* 如还有疑问，可以 [加入QQ群](https://shang.qq.com/wpa/qunwpa?idkey=1b94199f20fa607ca03d33a8b53f37203fbf721e84900a7e20d89ba5a6fd3da5) 或 前往`酷安FreezeYou!评论区` 或 至[论坛](https://forum.playhi.cf/forum.php?mod=forumdisplay&fid=58) 提问。
+* 如还有疑问，可以 [加入QQ群(704086494)](https://shang.qq.com/wpa/qunwpa?idkey=1b94199f20fa607ca03d33a8b53f37203fbf721e84900a7e20d89ba5a6fd3da5) 或 前往`酷安FreezeYou!评论区` 或 至[论坛](https://forum.playhi.cf/forum.php?mod=forumdisplay&fid=58) 提问。
