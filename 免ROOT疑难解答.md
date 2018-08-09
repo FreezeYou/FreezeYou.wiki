@@ -1,4 +1,5 @@
 ###### 注：免ROOT目前已知在部分特定系统环境下难以成功启用，如 个别搭载YunOS系统的设备、部分搭载Funtouch OS系统的设备。
+###### _[现已启用新的Wiki页→ ](https://wiki.playhi.cf/index.php?title=%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94_For_%E7%94%A8%E6%88%B7_-_FreezeYou#.E5.85.8DROOT.E6.BF.80.E6.B4.BB)_  
 ## 发生什么啦？
 ### adb server version doesn't match this client（常见于Windows用户）
 * 把解压后得到的adb文件，删去占用空间较大的那个（约2544KB），再试试？
