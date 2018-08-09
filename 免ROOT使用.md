@@ -11,7 +11,7 @@
 * **完整**解压缩先前下载的压缩包（.zip格式）
 * Linux用户执行解压后的 `apply.sh` ,Windows用户执行解压后的 `apply.cmd` 或 `apply` 
 * 如果`正在尝试启用免ROOT模式......`下方的提示包含 `Success:`，应该就成功了，如果出现`java.lang.IllegalStateException:`那么请检查您系统设置中`账户`中的账户是否**全部**删除了（需要全部删除，免ROOT启用后，可以再手动加回去）（实在删不掉的账户，可以试试先备份相关的应用数据以后卸载相关应用，成功后再恢复备份）
-* ###### [免ROOT疑难解答](https://github.com/Playhi/FreezeYou/wiki/%E5%85%8DROOT%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94)
+* ###### [免ROOT疑难解答](https://wiki.playhi.cf/index.php?title=%E7%96%91%E9%9A%BE%E8%A7%A3%E7%AD%94_For_%E7%94%A8%E6%88%B7_-_FreezeYou#.E5.85.8DROOT.E6.BF.80.E6.B4.BB)
 ## 操作截图
 ![截图](https://app.playhi.cf/freezeyou/pictures/20180207104242.png)
 ## 更多资料
