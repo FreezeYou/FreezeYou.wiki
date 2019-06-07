@@ -1,4 +1,5 @@
 ###### 最新公开版本：[![GitHub release](https://img.shields.io/github/release/Playhi/FreezeYou.svg)](https://github.com/Playhi/FreezeYou/releases)
+###### _[更新的 免ROOT激活流程](https://zidon.net/MRootUse.html)_
 ## 所需材料
 * ADB工具（下方提供）
 * 一些代码（下方提供）
